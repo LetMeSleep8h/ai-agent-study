@@ -1,2 +1,2 @@
 # ai-agent-study
-project-study
+ai-agent-project-study
